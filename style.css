@@ -1,0 +1,201 @@
+* {
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    color: #333;
+    background: url('Background.jpg') center center / cover no-repeat fixed;
+    position: relative;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px 24px;
+    background: #ffffff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    flex-wrap: wrap;
+}
+
+.photo {
+    width: 70px;
+    height: 70px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #4a76ff;
+}
+
+.header h1 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.header p {
+    margin: 4px 0 0;
+    color: #555;
+}
+
+.logout-area {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.logout-btn {
+    text-decoration: none;
+    background: #e74c3c;
+    color: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+}
+
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 16px;
+}
+
+.card {
+    background: white;
+    border-radius: 18px;
+    padding: 28px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+.card h2 {
+    margin-top: 0;
+    margin-bottom: 18px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+input[type="text"],
+input[type="password"] {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    outline: none;
+}
+
+button, .btn {
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 10px;
+    display: inline-block;
+    font-weight: bold;
+}
+
+button {
+    background: #4a76ff;
+    color: white;
+}
+
+.alert {
+    background: #ffe1e1;
+    color: #b00020;
+    padding: 12px 14px;
+    border-radius: 10px;
+    margin-bottom: 14px;
+}
+
+.todo-form {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    margin-bottom: 24px;
+}
+
+.todo-form input {
+    flex: 1;
+}
+
+.todo-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    background: #fafafa;
+    gap: 16px;
+}
+
+.todo-text {
+    font-size: 16px;
+}
+
+.todo-item.done .todo-text {
+    text-decoration: line-through;
+    color: #777;
+}
+
+.actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.done-btn {
+    background: #2ecc71;
+    color: white;
+}
+
+.delete-btn {
+    background: #e74c3c;
+    color: white;
+}
+
+.empty {
+    color: #777;
+}
+
+.disabled {
+    background: #95a5a6 !important;
+    cursor: not-allowed;
+    pointer-events: none;
+    opacity: 0.7;
+}
+
+/* background jadi abu-abu */
+.todo-item.done {
+    background: #e0e0e0;
+    border-color: #c0c0c0;
+}
+
+/* teks lebih pudar */
+.todo-item.done .todo-text {
+    color: #555;
+}
+
+/* tombol selesai jadi abu-abu */
+.todo-item.done .done-btn {
+    background: #95a5a6 !important;
+    cursor: not-allowed;
+    pointer-events: none;
+}
+
+/* tombol hapus tetap merah tapi sedikit pudar (opsional) */
+.todo-item.done .delete-btn {
+    opacity: 0.8;
+}
+
+.todo-item {
+    transition: all 0.3s ease;
+}
